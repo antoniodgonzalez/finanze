@@ -271,6 +271,7 @@ from infrastructure.repository.db.versions.v0.v13.v0130_3_btb_finance_integratio
 from infrastructure.repository.db.versions.v0.v13.v0130_4_discarded_suggestions import (
     V01304DiscardedSuggestions,
 )
+from infrastructure.repository.db.versions.v0.v13.v0130_5_kraken import V01305Kraken
 
 versions = [
     V0Genesis(),
@@ -373,6 +374,7 @@ versions = [
     V01302CommodityPurchaseDate(),
     V01303BtbFinanceIntegration(),
     V01304DiscardedSuggestions(),
+    V01305Kraken(),
 ]
 
 
